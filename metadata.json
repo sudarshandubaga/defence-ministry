@@ -1,0 +1,7 @@
+{
+  "name": "Join Indian Army - Recruitment Portal",
+  "description": "Official recruitment portal for the Indian Army, providing a seamless gateway for candidates to join the armed forces through various entry schemes including Agnipath.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
